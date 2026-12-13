@@ -1,0 +1,8 @@
+{
+  "name": "cityfix-robot-repair",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CityFix: Robot Repair - game 2D HTML5 (UAS Desain Game IT9063)",
+  "scripts": { "test": "node tests/qa.js" },
+  "devDependencies": { "jsdom": "^31.2.0" }
+}
